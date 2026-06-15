@@ -4,10 +4,15 @@ A simple C++ project.
 
 ## Build
 
+You can use the provided Makefile to build and run the project easily.
+
 ```bash
-mkdir build
-cd build
-cmake ..
+# Build the project
 make
-./simple_hello_world
+
+# Build and run the project
+make run
+
+# Clean the build directory
+make clean
 ```
